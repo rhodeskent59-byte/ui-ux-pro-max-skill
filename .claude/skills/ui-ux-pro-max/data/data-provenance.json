@@ -238,7 +238,7 @@
         "UI_Category": "Academic Journal / Scholarly Publishing"
       },
       "status": "active",
-      "verifiedAt": "2026-08-12",
+      "verifiedAt": "2026-12-30",
       "sla": "needs-review",
       "appliesTo": [
         "design-system"
@@ -252,6 +252,18 @@
         {
           "type": "derived",
           "ref": "colors.csv#Product Type=Academic Journal / Scholarly Publishing"
+        },
+        {
+          "type": "official",
+          "ref": "https://www.w3.org/WAI/WCAG22/Understanding/conformance.html"
+        },
+        {
+          "type": "official",
+          "ref": "https://www.w3.org/WAI/WCAG22/Understanding/multiple-ways.html"
+        },
+        {
+          "type": "official",
+          "ref": "https://www.crossref.org/display-guidelines/"
         }
       ]
     },
@@ -263,7 +275,7 @@
         "UI_Category": "API Developer Portal"
       },
       "status": "active",
-      "verifiedAt": "2026-08-12",
+      "verifiedAt": "2026-12-30",
       "sla": "needs-review",
       "appliesTo": [
         "design-system"
@@ -277,6 +289,22 @@
         {
           "type": "derived",
           "ref": "colors.csv#Product Type=API Developer Portal"
+        },
+        {
+          "type": "official",
+          "ref": "https://github.com/github/docs/blob/main/content/rest/using-the-rest-api/rate-limits-for-the-rest-api.md"
+        },
+        {
+          "type": "official",
+          "ref": "https://github.com/github/docs/blob/main/content/rest/about-the-rest-api/api-versions.md"
+        },
+        {
+          "type": "official",
+          "ref": "https://github.com/github/docs/blob/main/content/rest/authentication/authenticating-to-the-rest-api.md"
+        },
+        {
+          "type": "official",
+          "ref": "https://github.com/github/docs/blob/main/content/rest/using-the-rest-api/getting-started-with-the-rest-api.md"
         }
       ]
     },
@@ -338,7 +366,7 @@
         "UI_Category": "Status Page / Incident Management"
       },
       "status": "active",
-      "verifiedAt": "2026-08-12",
+      "verifiedAt": "2026-12-30",
       "sla": "needs-review",
       "appliesTo": [
         "design-system"
@@ -352,6 +380,22 @@
         {
           "type": "derived",
           "ref": "colors.csv#Product Type=Status Page / Incident Management"
+        },
+        {
+          "type": "official",
+          "ref": "https://support.atlassian.com/statuspage/docs/what-is-a-component/"
+        },
+        {
+          "type": "official",
+          "ref": "https://support.atlassian.com/statuspage/docs/top-level-status-and-incident-impact-calculations/"
+        },
+        {
+          "type": "official",
+          "ref": "https://support.atlassian.com/statuspage/docs/what-is-statuspage/"
+        },
+        {
+          "type": "official",
+          "ref": "https://support.atlassian.com/statuspage/docs/display-historical-uptime-of-components/"
         }
       ]
     },
@@ -413,7 +457,7 @@
         "UI_Category": "Changelog / Release Notes"
       },
       "status": "active",
-      "verifiedAt": "2026-08-12",
+      "verifiedAt": "2026-12-30",
       "sla": "needs-review",
       "appliesTo": [
         "design-system"
@@ -427,6 +471,14 @@
         {
           "type": "derived",
           "ref": "colors.csv#Product Type=Changelog / Release Notes"
+        },
+        {
+          "type": "official",
+          "ref": "https://github.com/semver/semver/blob/master/semver.md"
+        },
+        {
+          "type": "official",
+          "ref": "https://github.com/olivierlacan/keep-a-changelog/blob/main/source/en/1.1.0/index.html.haml"
         }
       ]
     },
@@ -488,7 +540,7 @@
         "UI_Category": "Conference / Symposium Landing Page"
       },
       "status": "active",
-      "verifiedAt": "2026-08-12",
+      "verifiedAt": "2026-12-30",
       "sla": "needs-review",
       "appliesTo": [
         "design-system"
@@ -502,6 +554,14 @@
         {
           "type": "derived",
           "ref": "colors.csv#Product Type=Conference / Symposium Landing Page"
+        },
+        {
+          "type": "official",
+          "ref": "https://events.ieee.org/planning-basics/getting-started/conference-organizer-timeline/"
+        },
+        {
+          "type": "official",
+          "ref": "https://www.acm.org/special-interest-groups/volunteer-resources/conference-planning/conference-promotion"
         }
       ]
     },
@@ -513,7 +573,7 @@
         "UI_Category": "Crowdfunding Platform"
       },
       "status": "active",
-      "verifiedAt": "2026-08-12",
+      "verifiedAt": "2026-12-30",
       "sla": "needs-review",
       "appliesTo": [
         "design-system"
@@ -527,6 +587,14 @@
         {
           "type": "derived",
           "ref": "colors.csv#Product Type=Crowdfunding Platform"
+        },
+        {
+          "type": "official",
+          "ref": "https://updates.kickstarter.com/how-crowdfunding-works-a-guide-for-creators/"
+        },
+        {
+          "type": "official",
+          "ref": "https://updates.kickstarter.com/how-to-back-a-crowdfunding-project-on-kickstarter/"
         }
       ]
     },
@@ -588,7 +656,7 @@
         "UI_Category": "Feature Flag / Config Management"
       },
       "status": "active",
-      "verifiedAt": "2026-08-12",
+      "verifiedAt": "2026-12-30",
       "sla": "needs-review",
       "appliesTo": [
         "design-system"
@@ -602,6 +670,22 @@
         {
           "type": "derived",
           "ref": "colors.csv#Product Type=Feature Flag / Config Management"
+        },
+        {
+          "type": "official",
+          "ref": "https://launchdarkly.com/docs/home/releases/percentage-rollouts"
+        },
+        {
+          "type": "official",
+          "ref": "https://launchdarkly.com/docs/home/flags/target-rules"
+        },
+        {
+          "type": "official",
+          "ref": "https://launchdarkly.com/docs/home/account/environment"
+        },
+        {
+          "type": "official",
+          "ref": "https://launchdarkly.com/docs/guides/flags/creating-flags"
         }
       ]
     },
@@ -663,7 +747,7 @@
         "UI_Category": "LMS (Learning Management System)"
       },
       "status": "active",
-      "verifiedAt": "2026-08-12",
+      "verifiedAt": "2026-12-30",
       "sla": "needs-review",
       "appliesTo": [
         "design-system"
@@ -677,6 +761,18 @@
         {
           "type": "derived",
           "ref": "colors.csv#Product Type=LMS (Learning Management System)"
+        },
+        {
+          "type": "official",
+          "ref": "https://docs.moodle.org/502/en/Dashboard"
+        },
+        {
+          "type": "official",
+          "ref": "https://docs.moodle.org/503/en/Using_Assignment"
+        },
+        {
+          "type": "official",
+          "ref": "https://docs.moodle.org/501/en/Activities_overview"
         }
       ]
     },
@@ -688,7 +784,7 @@
         "UI_Category": "No-code / Low-code Builder"
       },
       "status": "active",
-      "verifiedAt": "2026-08-12",
+      "verifiedAt": "2026-12-30",
       "sla": "needs-review",
       "appliesTo": [
         "design-system"
@@ -702,6 +798,18 @@
         {
           "type": "derived",
           "ref": "colors.csv#Product Type=No-code / Low-code Builder"
+        },
+        {
+          "type": "official",
+          "ref": "https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/power-apps-studio"
+        },
+        {
+          "type": "official",
+          "ref": "https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/keyboard-shortcuts"
+        },
+        {
+          "type": "official",
+          "ref": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html"
         }
       ]
     },
@@ -713,7 +821,7 @@
         "UI_Category": "Open Source Project Landing"
       },
       "status": "active",
-      "verifiedAt": "2026-08-12",
+      "verifiedAt": "2026-12-30",
       "sla": "needs-review",
       "appliesTo": [
         "design-system"
@@ -727,6 +835,22 @@
         {
           "type": "derived",
           "ref": "colors.csv#Product Type=Open Source Project Landing"
+        },
+        {
+          "type": "official",
+          "ref": "https://github.com/github/opensource.guide/blob/main/_articles/starting-a-project.md"
+        },
+        {
+          "type": "official",
+          "ref": "https://github.com/github/docs/blob/main/content/repositories/viewing-activity-and-data-for-your-repository/viewing-a-projects-contributors.md"
+        },
+        {
+          "type": "official",
+          "ref": "https://github.com/github/docs/blob/main/content/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages.md"
+        },
+        {
+          "type": "official",
+          "ref": "https://github.com/github/docs/blob/main/content/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository.md"
         }
       ]
     },
@@ -738,7 +862,7 @@
         "UI_Category": "Patient Portal / Health Records"
       },
       "status": "active",
-      "verifiedAt": "2026-08-12",
+      "verifiedAt": "2026-12-30",
       "sla": "needs-review",
       "appliesTo": [
         "design-system"
@@ -752,6 +876,14 @@
         {
           "type": "derived",
           "ref": "colors.csv#Product Type=Patient Portal / Health Records"
+        },
+        {
+          "type": "official",
+          "ref": "https://medlineplus.gov/ency/patientinstructions/000880.htm"
+        },
+        {
+          "type": "official",
+          "ref": "https://playbook.healthit.gov/playbook/pe/full/"
         }
       ]
     },
@@ -763,7 +895,7 @@
         "UI_Category": "Patent / IP Database"
       },
       "status": "active",
-      "verifiedAt": "2026-08-12",
+      "verifiedAt": "2026-12-30",
       "sla": "needs-review",
       "appliesTo": [
         "design-system"
@@ -777,6 +909,14 @@
         {
           "type": "derived",
           "ref": "colors.csv#Product Type=Patent / IP Database"
+        },
+        {
+          "type": "official",
+          "ref": "https://www.uspto.gov/patents/search/patent-search-strategy"
+        },
+        {
+          "type": "official",
+          "ref": "https://www.uspto.gov/patents/search/patent-public-search/faqs"
         }
       ]
     },
@@ -888,7 +1028,7 @@
         "UI_Category": "RPA / Automation Dashboard"
       },
       "status": "active",
-      "verifiedAt": "2026-08-12",
+      "verifiedAt": "2026-12-30",
       "sla": "needs-review",
       "appliesTo": [
         "design-system"
@@ -902,6 +1042,14 @@
         {
           "type": "derived",
           "ref": "colors.csv#Product Type=RPA / Automation Dashboard"
+        },
+        {
+          "type": "official",
+          "ref": "https://learn.microsoft.com/en-us/power-automate/automation-center-overview"
+        },
+        {
+          "type": "official",
+          "ref": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/desktop-flow-activity"
         }
       ]
     },
@@ -913,7 +1061,7 @@
         "UI_Category": "Survey / Form Builder"
       },
       "status": "active",
-      "verifiedAt": "2026-08-12",
+      "verifiedAt": "2026-12-30",
       "sla": "needs-review",
       "appliesTo": [
         "design-system"
@@ -927,6 +1075,26 @@
         {
           "type": "derived",
           "ref": "colors.csv#Product Type=Survey / Form Builder"
+        },
+        {
+          "type": "official",
+          "ref": "https://support.google.com/docs/answer/141062"
+        },
+        {
+          "type": "official",
+          "ref": "https://support.google.com/docs/answer/7322334"
+        },
+        {
+          "type": "official",
+          "ref": "https://support.google.com/docs/answer/139706"
+        },
+        {
+          "type": "official",
+          "ref": "https://support.google.com/a/users/answer/13138098"
+        },
+        {
+          "type": "official",
+          "ref": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html"
         }
       ]
     },
