@@ -114,6 +114,12 @@ OFFICIAL_SOURCE_HOSTS = {
     # UX research publishers and a government design system cited by the
     # form error-handling guidelines.
     "baymard.com", "designsystem.ontario.ca", "www.nngroup.com",
+    # Product documentation, standards bodies and public agencies cited by the
+    # product-type reasoning rules.
+    "docs.moodle.org", "events.ieee.org", "launchdarkly.com",
+    "learn.microsoft.com", "medlineplus.gov", "playbook.healthit.gov",
+    "support.atlassian.com", "support.google.com", "updates.kickstarter.com",
+    "www.acm.org", "www.crossref.org", "www.uspto.gov",
 }
 STACK_OFFICIAL_HOSTS = {
     "react": {"react.dev"},
